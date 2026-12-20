@@ -1,0 +1,10 @@
+[
+  {"id": 1, "name": "Total Energies Lekki Phase 1", "city": "Lagos", "petrol": 945.0, "diesel": 1280.0, "updated": "2026-12-18"},
+  {"id": 2, "name": "Mobil Ikeja GRA", "city": "Lagos", "petrol": 939.0, "diesel": 1295.0, "updated": "2026-12-18"},
+  {"id": 3, "name": "NNPC Mega Station Wuse", "city": "Abuja", "petrol": 910.0, "diesel": 1260.0, "updated": "2026-12-17"},
+  {"id": 4, "name": "Conoil Garki Area 11", "city": "Abuja", "petrol": 925.0, "diesel": 1275.0, "updated": "2026-12-18"},
+  {"id": 5, "name": "MRS Trans-Amadi", "city": "Port Harcourt", "petrol": 960.0, "diesel": 1240.0, "updated": "2026-12-16"},
+  {"id": 6, "name": "Ardova Rumuokoro", "city": "Port Harcourt", "petrol": 955.0, "diesel": 1255.0, "updated": "2026-12-18"},
+  {"id": 7, "name": "Total Energies Ring Road", "city": "Ibadan", "petrol": 930.0, "diesel": 1265.0, "updated": "2026-12-17"},
+  {"id": 8, "name": "NNPC Bodija", "city": "Ibadan", "petrol": 915.0, "diesel": 1250.0, "updated": "2026-12-18"}
+]

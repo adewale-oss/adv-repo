@@ -1,0 +1,15 @@
+order,weight_kg,distance_km,express
+ORD-301,1,18,no
+ORD-302,5,410,no
+ORD-303,5,9,no
+ORD-304,0.5,410,no
+ORD-305,5,26,yes
+ORD-306,7.5,410,no
+ORD-307,12,410,no
+ORD-308,7.5,18,yes
+ORD-309,7.5,18,no
+ORD-310,3.5,4,no
+ORD-311,12,9,yes
+ORD-312,12,4,no
+ORD-313,12,4,no
+ORD-314,3.5,120,no

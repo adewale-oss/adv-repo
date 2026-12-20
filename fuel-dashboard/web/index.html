@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fuel prices</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    table { border-collapse: collapse; margin-top: 1rem; }
+    th, td { border: 1px solid #ccc; padding: 6px 12px; text-align: left; }
+    .cheapest { background: #d9f5d9; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Fuel prices by station</h1>
+  <label>City:
+    <select id="city">
+      <option value="">All cities</option>
+      <option>Lagos</option>
+      <option>Abuja</option>
+      <option>Port Harcourt</option>
+      <option>Ibadan</option>
+    </select>
+  </label>
+  <p id="summary"></p>
+  <table>
+    <thead><tr><th>Station</th><th>City</th><th>Petrol (NGN/L)</th><th>Diesel (NGN/L)</th><th>Updated</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <script src="app.js"></script>
+</body>
+</html>
